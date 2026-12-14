@@ -12,5 +12,6 @@
  {"id": 1795603379353, "date": "2026-11-25", "desc": "Jared into the saver", "amount": 143, "cur": "AUD", "aud": 143, "rate": 1, "paidBy": "Jared", "for": "Saver", "cat": "Saver top-up", "by": "Claude"},
  {"id": 1796023779758, "date": "2026-11-30", "desc": "Villa balance to Jakob ($882 each)", "amount": 1764, "cur": "AUD", "aud": 1764, "rate": 1, "paidBy": "Saver", "for": "both", "cat": "Villa", "by": "Claude"},
  {"id": 1797240990504, "date": "2026-12-14", "desc": "Jared into the saver", "amount": 1921.8, "cur": "AUD", "aud": 1921.8, "rate": 1, "paidBy": "Jared", "for": "Saver", "cat": "Saver top-up", "by": "Claude"},
- {"id": 1797240991504, "date": "2026-12-14", "desc": "Travel insurance (both)", "amount": 211.25, "cur": "AUD", "aud": 211.25, "rate": 1, "paidBy": "Saver", "for": "both", "cat": "Insurance", "by": "Claude"}
+ {"id": 1797240991504, "date": "2026-12-14", "desc": "Travel insurance (both)", "amount": 211.25, "cur": "AUD", "aud": 211.25, "rate": 1, "paidBy": "Saver", "for": "both", "cat": "Insurance", "by": "Claude"},
+ {"id": 1797244341801, "date": "2026-12-14", "desc": "Jared into the saver (to reach $5,000)", "amount": 349.2, "cur": "AUD", "aud": 349.2, "rate": 1, "paidBy": "Jared", "for": "Saver", "cat": "Saver top-up", "by": "Claude"}
 ]
